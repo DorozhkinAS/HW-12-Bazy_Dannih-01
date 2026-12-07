@@ -32,6 +32,7 @@ docker run --name hw_db -p 5432:5432 -e POSTGRES_PASSWORD=12345 -d postgres:late
 
 Если схема вашей модели данных такая же, как в эталонном решении к заданию 1, то SQL для описания этой схемы:
 
+```
 --Сотрудники (Employees)
 
 CREATE TABLE employees (
@@ -115,6 +116,7 @@ project_id INT REFERENCES projects(project_id),
 PRIMARY KEY (employee_id, project_id)
 
 );
+```
 
 Диаграмма схемы БД из dbeaver:
 
